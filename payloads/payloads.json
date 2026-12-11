@@ -2,8 +2,8 @@
   "payloads": [
     {
       "name": "Atmosphère",
-      "version": "1.12.2",
-      "path": "payloads/ams-1.12.2.bin"
+      "version": "1.12.3",
+      "path": "payloads/ams-1.12.3.bin"
     },
     {
       "name": "Hekate",
